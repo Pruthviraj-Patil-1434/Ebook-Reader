@@ -7,7 +7,7 @@ This project was bootstrapped with [Create React App](https://github.com/faceboo
 In the project directory, you can run:
 
 ## The file Structure of .txt File
-### Note -  Title should not contains and end with  .,!,|," and each Quote should be end with these mentioned charchters
+### Note -  Title should not contains and should not ends with  .,!,|," and each Quote should be end with these mentioned charchters
 
 The Magic Of Thinking Big
 
